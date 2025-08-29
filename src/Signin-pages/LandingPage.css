@@ -1,0 +1,26 @@
+.landing-page {
+  height: 100vh;
+  background: linear-gradient(to right bottom, #a0f77a, #83d161e6); /* Background gradient */
+}
+
+.sign-in-button {
+  background-color: #4b8b3b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  border-radius: 5px;
+  width: 230px;
+  height: 50px;
+  font-family: "Moul", serif;
+  box-shadow: 6px 7px 6px 1px #3a6e2c;
+  transition: transform 0.2s ease, box-shadow 0.1s ease;
+  position: relative;
+}
+
+.sign-in-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 4px 5px 5px 0px #2f5222;
+}
